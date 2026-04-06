@@ -1,0 +1,241 @@
+--------------------------------------------------------------------------------
+                                                  mHM-UFZ v-5.13.3-dev0+a6ff915f
+                                                    L. Samaniego & R. Kumar, UFZ
+--------------------------------------------------------------------------------
+
+         M A I N  mHM  C O N F I G U R A T I O N  I N F O R M A T I O N         
+
+Number of domain                       1
+Total No. of gauges                    1
+Time Step [h]                          1
+            Domain                     1
+No. of cells L0                   123893
+            Domain                     1
+No. of cells L1                       49
+Total No. of nodes                    49
+Total No. of reaches                  48
+No. of cells L11                      49
+Total No. of gauges                    1
+Domain  1   Hydrology Resolution [o]           1.25000000E-01
+Domain  1   Routing Resolution [o]             1.25000000E-01
+Flag READ  restart                     F
+Flag WRITE restart                     F
+
+-------------------------------------------------------------
+                      Model Run Periods for Domain         1
+-------------------------------------------------------------
+                                       From                To
+                            Day Month  Year   Day Month  Year
+Warming Period (1)            6     1  1960    31    12  1979
+Evaluation Period (2)         1     1  1980    31    12  2019
+Simulation Period (1)+(2)     6     1  1960    31    12  2019
+
+--------------------------------------------------
+       Land Cover Observations for Domai         1
+--------------------------------------------------
+ Start Yea  End Year    Land cover scene     Land Cover File
+
+      1900      2100                   1              lc.asc
+
+-------------------------------------------------------
+  Initial Transfer Function Parameter Ranges (gammas)  
+-------------------------------------------------------
+         i            min            max        current                               name
+         1          0.150          0.400          0.308           canopyInterceptionFactor
+         2         -2.000          2.000          1.237           snowTreshholdTemperature
+         3          0.000          4.000          2.360             degreeDayFactor_forest
+         4          0.000          1.000          0.241         degreeDayFactor_impervious
+         5          0.000          2.000          0.283           degreeDayFactor_pervious
+         6          0.100          0.900          0.813    increaseDegreeDayFactorByPrecip
+         7          0.000          8.000          0.618          maxDegreeDayFactor_forest
+         8          0.000          8.000          5.696      maxDegreeDayFactor_impervious
+         9          0.000          8.000          1.042        maxDegreeDayFactor_pervious
+        10          5.000         10.000          5.063            orgMatterContent_forest
+        11          0.000          1.000          0.421        orgMatterContent_impervious
+        12          1.000          5.000          2.732          orgMatterContent_pervious
+        13          0.750          0.800          0.767             PTF_lower66_5_constant
+        14          0.001          0.001          0.001                 PTF_lower66_5_clay
+        15         -0.270         -0.250         -0.253                   PTF_lower66_5_Db
+        16          0.800          0.900          0.808            PTF_higher66_5_constant
+        17         -0.001         -0.001         -0.001                PTF_higher66_5_clay
+        18         -0.350         -0.300         -0.335                  PTF_higher66_5_Db
+        19         -1.200         -0.285         -0.680                    PTF_Ks_constant
+        20          0.006          0.026          0.019                        PTF_Ks_sand
+        21          0.003          0.013          0.010                        PTF_Ks_clay
+        22         60.960         60.960         60.960                  PTF_Ks_curveSlope
+        23          0.900          0.999          0.998     rootFractionCoefficient_forest
+        24          0.900          0.950          0.940 rootFractionCoefficient_impervious
+        25          0.001          0.090          0.008   rootFractionCoefficient_pervious
+        26          1.000          4.000          1.772            infiltrationShapeFactor
+        27          0.000          5.000          2.547          imperviousStorageCapacity
+        28          0.700          1.300          0.905             minCorrectionFactorPET
+        29          0.000          0.200          0.198             maxCorrectionFactorPET
+        30        160.000        200.000        160.164                  aspectTresholdPET
+        31         75.000        200.000        114.609     interflowStorageCapacityFactor
+        32          0.000         10.000          6.270           interflowRecession_slope
+        33          1.000          3.000          1.027      fastInterflowRecession_forest
+        34          1.000         30.000         14.511          slowInterflowRecession_Ks
+        35          0.050          0.300          0.127              exponentSlowInterflow
+        36          0.000         50.000         37.981                rechargeCoefficient
+        37         -5.000          5.000         -3.939             rechargeFactor_karstic
+        38          1.000          1.000          1.000      gain_loss_GWreservoir_karstic
+        39          0.100        100.000         30.000                       slope_factor
+        40          1.000       1000.000        320.506                      GeoParam(1,:)
+        41          1.000       1000.000        342.814                      GeoParam(2,:)
+        42          1.000       1000.000        495.987                      GeoParam(3,:)
+        43          1.000       1000.000        100.000                      GeoParam(4,:)
+        44          1.000       1000.000        100.000                      GeoParam(5,:)
+        45          1.000       1000.000        100.000                      GeoParam(6,:)
+        46          1.000       1000.000        100.000                      GeoParam(7,:)
+        47          1.000       1000.000        100.000                      GeoParam(8,:)
+        48          1.000       1000.000        153.737                      GeoParam(9,:)
+        49          1.000       1000.000        198.914                     GeoParam(10,:)
+        50          1.000       1000.000        105.333                     GeoParam(11,:)
+        51          1.000       1000.000        655.946                     GeoParam(12,:)
+        52          1.000       1000.000        732.985                     GeoParam(13,:)
+        53          1.000       1000.000        100.000                     GeoParam(14,:)
+        54          1.000       1000.000        100.000                     GeoParam(15,:)
+        55          1.000       1000.000        100.000                     GeoParam(16,:)
+
+--------------------------------------------------
+                Domain Runoff Data                
+--------------------------------------------------
+ Gauge No.  Domain I     Qmax[m3/s]     Qmin[m3/s]
+         1         1       1135.000         19.788
+
+--------------------------------------------------------------------------------
+                          Domain-wise Configuratio
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+                                 Directory list
+--------------------------------------------------------------------------------
+Directory to morphological input             /Users/aleynaturan/Desktop/a/hydroclimatology/assignment_4/inputs_5710001/morph/                                                                                                                                                                                
+Directory to land cover input                ../inputs_5710001/morph/                                                                                                                                                                                                                                        
+Directory to gauging station input           ../inputs_5710001/gauge/                                                                                                                                                                                                                                        
+Directory to precipitation input             ../inputs_5710001/meteo_era5_1950_2020/                                                                                                                                                                                                                         
+Directory to temperature input               ../inputs_5710001/meteo_era5_1950_2020/                                                                                                                                                                                                                         
+Directory to reference ET input              ../inputs_5710001/meteo_era5_1950_2020/                                                                                                                                                                                                                         
+Directory to write output by default         ../outputs_5710001/                                                                                                                                                                                                                                             
+File to write mHM output when restarted                                                                                                                                                                                                                                                                      
+
+------------------------------
+River Network  (Routing level)
+------------------------------
+                                           Label 0 = intermediate draining cell 
+                                           Label 1 = headwater cell             
+                                           Label 2 = sink cell                  
+
+--------------------
+   Overall     Domai
+      Cell   Routing
+        Id   Node Id
+--------------------
+         1
+         2
+         3
+         4
+         5
+         6
+         7
+         8
+         9
+        10
+        11
+        12
+        13
+        14
+        15
+        16
+        17
+        18
+        19
+        20
+        21
+        22
+        23
+        24
+        25
+        26
+        27
+        28
+        29
+        30
+        31
+        32
+        33
+        34
+        35
+        36
+        37
+        38
+        39
+        40
+        41
+        42
+        43
+        44
+        45
+        46
+        47
+        48
+        49
+
+------------------------------
+  Modeling   Routing Effective
+      Cell   Cell Id      Area
+        Id       [-]     [km2]
+------------------------------
+         1         1    19.755
+         2         2    35.883
+         3         3   133.350
+         4         4    90.710
+         5         5    85.583
+         6         6   147.657
+         7         7   113.899
+         8         8    92.183
+         9         9    40.131
+        10        10   140.750
+        11        11   161.228
+        12        12   161.228
+        13        13    84.873
+        14        14     3.693
+        15        15   156.630
+        16        16   160.995
+        17        17   160.995
+        18        18   160.838
+        19        19    16.121
+        20        20    47.098
+        21        21   160.762
+        22        22   160.762
+        23        23   160.762
+        24        24   157.545
+        25        25     3.846
+        26        26    43.147
+        27        27   160.528
+        28        28   160.528
+        29        29   160.528
+        30        30   138.264
+        31        31     0.901
+        32        32     2.115
+        33        33   139.522
+        34        34   160.293
+        35        35   160.293
+        36        36   148.750
+        37        37    16.159
+        38        38    52.811
+        39        39    80.828
+        40        40   160.057
+        41        41   160.057
+        42        42    43.223
+        43        43    18.737
+        44        44   124.525
+        45        45   159.821
+        46        46    69.090
+        47        47    15.554
+        48        48    23.585
+        49        49     4.756
+------------------------------
+     Total[km2]       4861.348
+
+
